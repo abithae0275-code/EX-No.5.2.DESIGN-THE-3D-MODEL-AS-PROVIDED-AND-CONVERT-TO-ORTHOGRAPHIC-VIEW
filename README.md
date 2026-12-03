@@ -19,8 +19,7 @@ Select sketch option and choose create sketch
  Use the extrude option to convert the 2D to 3D.
 ### STEP-5:
 Change from design mode to diagram mode          
-          
-   ### STEP-6:
+### STEP-6:
 1. Select the base view and position the model to project from base view 
 2. Select the projected view to generate orthographic projections
 ## INPUT
